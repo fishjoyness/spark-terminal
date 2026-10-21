@@ -1,0 +1,5 @@
+# Diagnostic A/B build only. This file must be supplied after sdkconfig.defaults
+# through SDKCONFIG_DEFAULTS and must never replace the production defaults.
+# It keeps HTTPS certificate validation and the same MbedTLS protocol, but uses
+# software AES so TLS no longer needs the ESP32-S3 AES DMA bounce buffer.
+# CONFIG_MBEDTLS_HARDWARE_AES is not set

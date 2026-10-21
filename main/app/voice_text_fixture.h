@@ -1,0 +1,55 @@
+#pragma once
+
+namespace spark::app {
+
+// LOCAL_INTERACTIVE hardware fixture. It intentionally exceeds the former
+// 1024-byte product buffer and produces well over 40 visual lines at 272 px.
+inline constexpr char kLongVoiceTextFixture[] =
+    "[START OF FULL RESPONSE]\n"
+    "人工智能正在快速发展，它已经进入我们的学习和生活。\n"
+    "第一部分说明稳定知识应该由主模型直接回答。\n"
+    "Spark is a small AI terminal for focused learning.\n"
+    "它能够把中文、English、数字 12345 和标点一起显示。\n"
+    "每一行都必须经过完整的 UTF-8 visual layout。\n"
+    "旋钮顺时针转动以后，阅读窗口应该向下移动一行。\n"
+    "旋钮逆时针转动以后，阅读窗口应该向上移动一行。\n"
+    "The viewport must never silently discard trailing text.\n"
+    "这是第十段测试内容，用来确认旧的 1024-byte 限制已经删除。\n"
+    "回答完成以后，页面默认从第一行开始，而不是直接跳到底部。\n"
+    "用户可以慢慢阅读，不会因为 1.8 秒或 5 秒 timer 返回首页。\n"
+    "只有 RED SHORT 才能离开完整回答阅读页。\n"
+    "EC11 click 和 GREEN 不应该偷偷关闭这个页面。\n"
+    "Line fifteen includes ASCII: Spark, Qwen, AI, Wi-Fi, GPT.\n"
+    "长句会按照 glyph advance 和可用宽度自动换成 visual lines。\n"
+    "换行计算必须遍历完整回答，不能碰到屏幕底部就提前停止。\n"
+    "右边距和底部边距仍然需要保护最后一个字符。\n"
+    "如果回答很长，maxScroll 必须根据 lineCount 动态计算。\n"
+    "固定 63 行或固定五六行的产品上限都不再存在。\n"
+    "[MIDDLE OF FULL RESPONSE]\n"
+    "现在进入中间部分，继续增加足够多的中文测试文字。\n"
+    "This middle English sentence verifies mixed-font fallback behavior.\n"
+    "数字测试：2026-08-20，时间 20:19，比例 99.5%。\n"
+    "标点测试：，。！？；：“”《》()[]-_/+。\n"
+    "完整回答存储在 PSRAM 中，不放进 main task 的大型栈数组。\n"
+    "HTTP worker 只把指针所有权交给 LocalApp，不复制第二份全文。\n"
+    "页面模型继续引用同一份只读文本，直到用户返回 HOME。\n"
+    "The quick brown fox jumps over the lazy dog, 0123456789.\n"
+    "这段内容用于确认顺时针可以经过中点继续向后阅读。\n"
+    "下一段仍然必须出现，不能在中间标记附近被错误截断。\n"
+    "如果达到产品安全上限，串口必须明确记录 truncated=true。\n"
+    "正常长度的真实回答不应触发十六 KB 的安全上限。\n"
+    "Layout pass counts every visual line before choosing the viewport.\n"
+    "Render pass only draws the six lines selected by topLineIndex.\n"
+    "这将布局和裁剪分开，屏幕小不再意味着回答本身被丢弃。\n"
+    "继续顺时针滚动，应当逐行接近回答最后一页。\n"
+    "继续逆时针滚动，也应当逐行回到回答开头。\n"
+    "No automatic timeout is allowed on the VOICE_RESULT screen.\n"
+    "这是一条接近末尾的测试内容，但还不是最终标记。\n"
+    "倒数第五段确认中文字符不会在 UTF-8 字节中间断开。\n"
+    "倒数第四段确认 English words remain readable and wrapped.\n"
+    "倒数第三段确认数字 9876543210 和常用符号完整。\n"
+    "倒数第二段要求最后一个 viewport 能安全画在屏幕区域内。\n"
+    "最后一段之后必须还能看到明确的结束标记。\n"
+    "[END OF FULL RESPONSE]";
+
+}  // namespace spark::app

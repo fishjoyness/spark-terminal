@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1420" height="370" viewBox="0 0 1420 370">
+  <defs>
+    <style>
+      .label{font:20px 'Microsoft YaHei',sans-serif;fill:#66717f}.screen{fill:#0b1117;stroke:#26313b;stroke-width:3}.startup{fill:#010101}.muted{fill:#8d99a6}.white{fill:#f2f5f7}.blue{fill:#4b9cff}.yellow{fill:#f4ad42}.green{fill:#39cf75}.h1{font:700 28px 'Microsoft YaHei',sans-serif}.h2{font:22px 'Microsoft YaHei',sans-serif}.body{font:18px 'Microsoft YaHei',sans-serif}.small{font:15px 'Microsoft YaHei',sans-serif}.line{stroke:#26313b;stroke-width:2}
+    </style>
+  </defs>
+  <rect width="1420" height="370" fill="#f6f7f8"/>
+
+  <g transform="translate(20 55)">
+    <text class="label" x="0" y="-16">首次开机</text><rect class="screen startup" x="0" y="0" width="320" height="240" rx="10"/>
+    <image href="spark-logo-original.png" x="50" y="5" width="220" height="165"/>
+    <text x="160" y="190" text-anchor="middle" class="white h1">Welcome to Spark</text>
+  </g>
+
+  <g transform="translate(373 55)">
+    <text class="label" x="0" y="-16">首次配网</text><rect class="screen" x="0" y="0" width="320" height="240" rx="10"/>
+    <path d="M125 76 Q160 45 195 76 M136 88 Q160 67 184 88 M149 101 Q160 91 171 101" stroke="#4b9cff" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <circle cx="160" cy="112" r="5" fill="#4b9cff"/>
+    <text x="160" y="151" text-anchor="middle" class="white h1">连接 Spark App</text>
+    <text x="160" y="193" text-anchor="middle" class="blue small">正在开启蓝牙配网</text>
+  </g>
+
+  <g transform="translate(726 55)">
+    <text class="label" x="0" y="-16">手机正在配网</text><rect class="screen" x="0" y="0" width="320" height="240" rx="10"/>
+    <text x="28" y="47" class="white h1">蓝牙配网</text><line x1="20" y1="64" x2="300" y2="64" class="line"/>
+    <text x="28" y="100" class="muted body">请在 Spark App 中添加网络</text>
+    <rect x="28" y="120" width="264" height="77" rx="8" fill="#111c27" stroke="#4b9cff"/>
+    <text x="44" y="149" class="muted small">设备</text><text x="276" y="149" text-anchor="end" class="white body">Spark-A3F2</text>
+    <text x="44" y="181" class="muted small">配对码</text><text x="276" y="181" text-anchor="end" class="blue h2">482 731</text>
+    <text x="160" y="223" text-anchor="middle" class="muted small">密码仅发送到本机</text>
+  </g>
+
+  <g transform="translate(1079 55)">
+    <text class="label" x="0" y="-16">冷启动没有可用网络</text><rect class="screen" x="0" y="0" width="320" height="240" rx="10"/>
+    <circle cx="160" cy="69" r="28" fill="none" stroke="#f4ad42" stroke-width="4"/><path d="M142 51 L178 87 M178 51 L142 87" stroke="#f4ad42" stroke-width="4" stroke-linecap="round"/>
+    <text x="160" y="126" text-anchor="middle" class="white h1">网络不可用</text>
+    <rect x="37" y="155" width="246" height="35" rx="17" fill="#2a2114"/>
+    <text x="160" y="179" text-anchor="middle" class="yellow body">长按绿键 3 秒连接手机</text>
+  </g>
+
+  <text x="710" y="338" text-anchor="middle" class="muted body">这些是启动 / 配网辅助页；联网后回到六张正式业务页面，普通临时断网只显示黄色小状态。</text>
+</svg>

@@ -1,0 +1,33 @@
+# Spark terminal baseline: YD-ESP32-23 / ESP32-S3-N16R8.
+# Formal toolchain: ESP-IDF v5.5.5 exactly.
+CONFIG_IDF_TARGET="esp32s3"
+CONFIG_ESPTOOLPY_FLASHSIZE_16MB=y
+CONFIG_SPIRAM=y
+CONFIG_SPIRAM_MODE_OCT=y
+CONFIG_SPIRAM_SPEED_80M=y
+CONFIG_SPIRAM_USE_MALLOC=y
+# Preserve an internal/DMA-only pool for the ESP32-S3 AES DMA bounce buffer.
+# Generic allocations up to 4 KiB still prefer internal RAM; larger HTTP and
+# application allocations prefer PSRAM. Explicit MALLOC_CAP_INTERNAL/DMA
+# allocations keep access to the reserved pool.
+CONFIG_SPIRAM_MALLOC_ALWAYSINTERNAL=4096
+CONFIG_SPIRAM_MALLOC_RESERVE_INTERNAL=32768
+# MbedTLS dynamic objects remain in PSRAM while the hardware crypto/DMA ports
+# retain their explicit internal/DMA allocations.
+CONFIG_MBEDTLS_EXTERNAL_MEM_ALLOC=y
+CONFIG_MBEDTLS_CERTIFICATE_BUNDLE=y
+CONFIG_BT_ENABLED=y
+CONFIG_BT_NIMBLE_ENABLED=y
+CONFIG_BT_NIMBLE_ROLE_PERIPHERAL=y
+CONFIG_BT_NIMBLE_ATT_PREFERRED_MTU=517
+CONFIG_BT_NIMBLE_MAX_CONNECTIONS=1
+CONFIG_PARTITION_TABLE_CUSTOM=y
+CONFIG_PARTITION_TABLE_CUSTOM_FILENAME="partitions.csv"
+
+# Full-page rendering and diagnostics execute on ESP-IDF's main task. The
+# 3584-byte default left only ~612 bytes before a HOME render and reproducibly
+# overflowed when wrapping ROOT page 5 back to page 1.
+CONFIG_ESP_MAIN_TASK_STACK_SIZE=8192
+
+# Production and development intentionally share the same OTA-capable layout
+# so NVS, app slot and future storage offsets do not change at release time.

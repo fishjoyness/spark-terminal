@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="590" viewBox="0 0 1040 590">
+  <style>
+    .screen{fill:#0B0F14;stroke:#27313D;stroke-width:2}.surface{fill:#121922}.divider{stroke:#27313D;stroke-width:1}
+    .p{fill:#F2F5F7;font-family:"Microsoft YaHei",sans-serif}.s{fill:#8B949E;font-family:"Microsoft YaHei",sans-serif}
+    .blue{fill:#4CA7FF;font-family:"Microsoft YaHei",sans-serif}.green{fill:#2BCB70;font-family:"Microsoft YaHei",sans-serif}
+    .label{fill:#56606B;font:14px "Microsoft YaHei",sans-serif;letter-spacing:.4px}.mono{font-family:Consolas,"Microsoft YaHei",monospace}
+  </style>
+
+  <text x="20" y="22" class="label">HOME / IDLE</text>
+  <rect x="20" y="32" width="320" height="240" rx="8" class="screen"/>
+  <text x="36" y="60" class="s" font-size="16">08/13　周四</text><text x="324" y="60" class="p" font-size="19" text-anchor="end">14:23</text>
+  <line x1="20" y1="72" x2="340" y2="72" class="divider"/>
+  <text x="36" y="139" class="blue" font-size="27">14:00 - 16:00</text><text x="324" y="139" class="p" font-size="27" text-anchor="end">写数学</text>
+  <line x1="36" y1="184" x2="324" y2="184" class="divider"/>
+  <text x="36" y="232" class="p" font-size="20">16:00 - 18:00</text><text x="324" y="232" class="p" font-size="20" text-anchor="end">英语阅读</text>
+
+  <text x="360" y="22" class="label">FOCUS RUNNING</text>
+  <rect x="360" y="32" width="320" height="240" rx="8" class="screen"/>
+  <text x="376" y="60" class="s" font-size="16">08/13　周四</text><text x="664" y="60" class="p" font-size="19" text-anchor="end">14:23</text>
+  <line x1="360" y1="72" x2="680" y2="72" class="divider"/>
+  <text x="376" y="114" class="s" font-size="20">14:00 - 16:00</text><text x="664" y="114" class="p" font-size="20" text-anchor="end">写数学</text>
+  <line x1="376" y1="132" x2="664" y2="132" class="divider"/><rect x="376" y="151" width="4" height="78" rx="2" fill="#4C9AFF"/>
+  <text x="396" y="178" class="p" font-size="22">数学·刷题</text><text x="522" y="225" class="green mono" font-size="38" text-anchor="middle">00:31:18</text>
+
+  <text x="700" y="22" class="label">TODAY SCHEDULE</text>
+  <rect x="700" y="32" width="320" height="240" rx="8" class="screen"/>
+  <text x="716" y="60" class="s" font-size="16">08/13　周四</text><text x="1004" y="60" class="p" font-size="19" text-anchor="end">14:23</text>
+  <line x1="700" y1="72" x2="1020" y2="72" class="divider"/><text x="716" y="105" class="p" font-size="22" font-weight="600">今日日程</text>
+  <rect x="716" y="122" width="288" height="48" rx="6" class="surface"/><rect x="716" y="122" width="4" height="48" rx="2" fill="#4CA7FF"/>
+  <text x="736" y="154" class="blue" font-size="21">16:00</text><text x="988" y="154" class="p" font-size="21" text-anchor="end">英语阅读</text>
+  <text x="736" y="212" class="s" font-size="21">18:00</text><text x="988" y="212" class="p" font-size="21" text-anchor="end">错题复盘</text>
+  <text x="1004" y="251" class="s mono" font-size="12" text-anchor="end">1-2 / 4</text>
+
+  <text x="20" y="315" class="label">COMPLETION FEEDBACK</text>
+  <rect x="20" y="325" width="320" height="240" rx="8" class="screen"/>
+  <text x="36" y="353" class="s" font-size="16">08/13　周四</text><text x="324" y="353" class="p" font-size="19" text-anchor="end">14:54</text>
+  <line x1="20" y1="365" x2="340" y2="365" class="divider"/>
+  <rect x="87" y="403" width="5" height="11" rx="1" fill="#4C9AFF" transform="rotate(-18 90 408)"/><rect x="248" y="409" width="5" height="10" rx="1" fill="#22B8A7" transform="rotate(22 250 414)"/>
+  <rect x="112" y="467" width="4" height="9" rx="1" fill="#F59E42" transform="rotate(28 114 471)"/><rect x="224" y="477" width="4" height="9" rx="1" fill="#9B7BFF" transform="rotate(-25 226 481)"/>
+  <circle cx="180" cy="422" r="28" fill="#12261C" stroke="#2BCB70" stroke-width="2"/><text x="180" y="433" class="green" font-size="35" text-anchor="middle">✓</text>
+  <text x="180" y="480" class="p" font-size="27" font-weight="600" text-anchor="middle">专注完成</text>
+  <text x="180" y="526" class="p" font-size="20" text-anchor="middle">数学·刷题　00:31:18</text>
+
+  <text x="360" y="315" class="label">TODAY ACHIEVEMENT</text>
+  <rect x="360" y="325" width="320" height="240" rx="8" class="screen"/>
+  <text x="376" y="353" class="s" font-size="16">08/13　周四</text><text x="664" y="353" class="p" font-size="19" text-anchor="end">14:23</text>
+  <line x1="360" y1="365" x2="680" y2="365" class="divider"/><text x="376" y="402" class="p" font-size="22" font-weight="600">今日成就</text>
+  <text x="520" y="470" class="green" font-size="37" font-weight="600" text-anchor="middle">2 小时 06 分</text>
+  <line x1="392" y1="495" x2="648" y2="495" class="divider"/>
+  <text x="442" y="522" class="s" font-size="14" text-anchor="middle">完成次数</text><text x="442" y="549" class="p" font-size="21" text-anchor="middle">4 次</text>
+  <text x="598" y="522" class="s" font-size="14" text-anchor="middle">连续专注</text><text x="598" y="549" class="p" font-size="21" text-anchor="middle">7 天</text>
+
+  <text x="700" y="315" class="label">AMBIENT / LOW BRIGHTNESS</text>
+  <rect x="700" y="325" width="320" height="240" rx="8" fill="#080B0F" stroke="#27313D" stroke-width="2"/>
+  <text x="860" y="430" fill="#BBC2C9" class="mono" font-size="65" text-anchor="middle">14:23</text>
+  <text x="860" y="466" fill="#66707A" font-family="Microsoft YaHei,sans-serif" font-size="16" text-anchor="middle">08月13日　周四</text>
+  <line x1="736" y1="495" x2="984" y2="495" stroke="#1D252E"/>
+  <text x="736" y="538" fill="#66707A" font-family="Microsoft YaHei,sans-serif" font-size="18">14:00 - 16:00</text><text x="984" y="538" fill="#A2AAB2" font-family="Microsoft YaHei,sans-serif" font-size="18" text-anchor="end">写数学</text>
+</svg>
